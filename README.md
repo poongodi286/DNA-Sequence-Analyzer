@@ -57,3 +57,6 @@ It also allows users to save analysis results as a PDF report.
 
 ## Project Purpose
 This project demonstrates basic bioinformatics concepts and Python programming through DNA sequence analysis and visualizatio
+## Project Screenshot
+
+![DNA Sequence Analyzer](DNA_Project.png)
