@@ -56,7 +56,4 @@ The application displays:
 It also allows users to save analysis results as a PDF report.
 
 ## Project Purpose
-This project demonstrates basic bioinformatics concepts and Python programming through DNA sequence analysis and visualization.
-
-## Author
-Created as a Startup Internship Project.
+This project demonstrates basic bioinformatics concepts and Python programming through DNA sequence analysis and visualizatio
